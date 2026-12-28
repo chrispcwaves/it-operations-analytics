@@ -1,0 +1,2692 @@
+{
+  "as_of": "2026-12-01 00:00:00",
+  "services": [
+    "Accounts",
+    "Billing",
+    "Catalog",
+    "Orders",
+    "Reporting"
+  ],
+  "priorities": [
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "reports": {
+    "All|All": {
+      "metrics": {
+        "total": 1200,
+        "resolved": 1182,
+        "open": 18,
+        "breaches": 224,
+        "overdue_open": 15,
+        "mttr_minutes": 935.0,
+        "breach_pct": 18.7
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 245,
+          "breaches": 46
+        },
+        {
+          "month": "2026-08",
+          "total": 230,
+          "breaches": 43
+        },
+        {
+          "month": "2026-09",
+          "total": 245,
+          "breaches": 44
+        },
+        {
+          "month": "2026-10",
+          "total": 234,
+          "breaches": 34
+        },
+        {
+          "month": "2026-11",
+          "total": 246,
+          "breaches": 57
+        }
+      ],
+      "services": [
+        {
+          "name": "Orders",
+          "total": 362,
+          "breaches": 103
+        },
+        {
+          "name": "Billing",
+          "total": 293,
+          "breaches": 51
+        },
+        {
+          "name": "Catalog",
+          "total": 189,
+          "breaches": 24
+        },
+        {
+          "name": "Reporting",
+          "total": 183,
+          "breaches": 19
+        },
+        {
+          "name": "Accounts",
+          "total": 173,
+          "breaches": 27
+        }
+      ],
+      "categories": [
+        {
+          "name": "Access",
+          "total": 297
+        },
+        {
+          "name": "Performance",
+          "total": 280
+        },
+        {
+          "name": "Database",
+          "total": 259
+        },
+        {
+          "name": "Integration",
+          "total": 247
+        },
+        {
+          "name": "Availability",
+          "total": 117
+        }
+      ],
+      "overdue": [
+        {
+          "incident_id": "INC-00272",
+          "service": "Accounts",
+          "priority": "P4",
+          "category": "Integration",
+          "opened_at": "2026-07-24 04:23:00",
+          "sla_minutes": 2880,
+          "age_minutes": 186937
+        },
+        {
+          "incident_id": "INC-00060",
+          "service": "Orders",
+          "priority": "P3",
+          "category": "Integration",
+          "opened_at": "2026-09-11 18:06:00",
+          "sla_minutes": 1440,
+          "age_minutes": 115554
+        },
+        {
+          "incident_id": "INC-00485",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Availability",
+          "opened_at": "2026-09-12 10:39:00",
+          "sla_minutes": 1440,
+          "age_minutes": 114561
+        },
+        {
+          "incident_id": "INC-00722",
+          "service": "Orders",
+          "priority": "P2",
+          "category": "Access",
+          "opened_at": "2026-10-14 17:24:00",
+          "sla_minutes": 240,
+          "age_minutes": 68076
+        },
+        {
+          "incident_id": "INC-00724",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Access",
+          "opened_at": "2026-11-01 17:02:00",
+          "sla_minutes": 1440,
+          "age_minutes": 42178
+        },
+        {
+          "incident_id": "INC-00507",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Database",
+          "opened_at": "2026-11-02 06:34:00",
+          "sla_minutes": 1440,
+          "age_minutes": 41366
+        },
+        {
+          "incident_id": "INC-00182",
+          "service": "Orders",
+          "priority": "P4",
+          "category": "Performance",
+          "opened_at": "2026-11-02 18:37:00",
+          "sla_minutes": 2880,
+          "age_minutes": 40643
+        },
+        {
+          "incident_id": "INC-00719",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Integration",
+          "opened_at": "2026-11-04 08:42:00",
+          "sla_minutes": 1440,
+          "age_minutes": 38358
+        },
+        {
+          "incident_id": "INC-00736",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Database",
+          "opened_at": "2026-11-04 12:43:00",
+          "sla_minutes": 1440,
+          "age_minutes": 38117
+        },
+        {
+          "incident_id": "INC-00053",
+          "service": "Orders",
+          "priority": "P3",
+          "category": "Access",
+          "opened_at": "2026-11-12 04:10:00",
+          "sla_minutes": 1440,
+          "age_minutes": 27110
+        },
+        {
+          "incident_id": "INC-00367",
+          "service": "Orders",
+          "priority": "P4",
+          "category": "Access",
+          "opened_at": "2026-11-18 05:47:00",
+          "sla_minutes": 2880,
+          "age_minutes": 18373
+        },
+        {
+          "incident_id": "INC-00886",
+          "service": "Billing",
+          "priority": "P3",
+          "category": "Integration",
+          "opened_at": "2026-11-25 20:45:00",
+          "sla_minutes": 1440,
+          "age_minutes": 7395
+        },
+        {
+          "incident_id": "INC-00302",
+          "service": "Accounts",
+          "priority": "P2",
+          "category": "Database",
+          "opened_at": "2026-11-27 09:39:00",
+          "sla_minutes": 240,
+          "age_minutes": 5181
+        },
+        {
+          "incident_id": "INC-01121",
+          "service": "Billing",
+          "priority": "P4",
+          "category": "Integration",
+          "opened_at": "2026-11-28 17:05:00",
+          "sla_minutes": 2880,
+          "age_minutes": 3295
+        },
+        {
+          "incident_id": "INC-00460",
+          "service": "Billing",
+          "priority": "P1",
+          "category": "Integration",
+          "opened_at": "2026-11-29 16:25:00",
+          "sla_minutes": 60,
+          "age_minutes": 1895
+        }
+      ]
+    },
+    "All|P1": {
+      "metrics": {
+        "total": 51,
+        "resolved": 50,
+        "open": 1,
+        "breaches": 14,
+        "overdue_open": 1,
+        "mttr_minutes": 40.7,
+        "breach_pct": 27.5
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 13,
+          "breaches": 2
+        },
+        {
+          "month": "2026-08",
+          "total": 8,
+          "breaches": 4
+        },
+        {
+          "month": "2026-09",
+          "total": 11,
+          "breaches": 2
+        },
+        {
+          "month": "2026-10",
+          "total": 7,
+          "breaches": 3
+        },
+        {
+          "month": "2026-11",
+          "total": 12,
+          "breaches": 3
+        }
+      ],
+      "services": [
+        {
+          "name": "Orders",
+          "total": 15,
+          "breaches": 7
+        },
+        {
+          "name": "Billing",
+          "total": 11,
+          "breaches": 3
+        },
+        {
+          "name": "Accounts",
+          "total": 9,
+          "breaches": 2
+        },
+        {
+          "name": "Reporting",
+          "total": 9,
+          "breaches": 0
+        },
+        {
+          "name": "Catalog",
+          "total": 7,
+          "breaches": 2
+        }
+      ],
+      "categories": [
+        {
+          "name": "Database",
+          "total": 20
+        },
+        {
+          "name": "Integration",
+          "total": 11
+        },
+        {
+          "name": "Availability",
+          "total": 8
+        },
+        {
+          "name": "Performance",
+          "total": 7
+        },
+        {
+          "name": "Access",
+          "total": 5
+        }
+      ],
+      "overdue": [
+        {
+          "incident_id": "INC-00460",
+          "service": "Billing",
+          "priority": "P1",
+          "category": "Integration",
+          "opened_at": "2026-11-29 16:25:00",
+          "sla_minutes": 60,
+          "age_minutes": 1895
+        }
+      ]
+    },
+    "All|P2": {
+      "metrics": {
+        "total": 267,
+        "resolved": 265,
+        "open": 2,
+        "breaches": 48,
+        "overdue_open": 2,
+        "mttr_minutes": 159.1,
+        "breach_pct": 18.0
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 49,
+          "breaches": 8
+        },
+        {
+          "month": "2026-08",
+          "total": 59,
+          "breaches": 13
+        },
+        {
+          "month": "2026-09",
+          "total": 54,
+          "breaches": 12
+        },
+        {
+          "month": "2026-10",
+          "total": 53,
+          "breaches": 8
+        },
+        {
+          "month": "2026-11",
+          "total": 52,
+          "breaches": 7
+        }
+      ],
+      "services": [
+        {
+          "name": "Orders",
+          "total": 77,
+          "breaches": 20
+        },
+        {
+          "name": "Billing",
+          "total": 57,
+          "breaches": 13
+        },
+        {
+          "name": "Accounts",
+          "total": 51,
+          "breaches": 7
+        },
+        {
+          "name": "Catalog",
+          "total": 46,
+          "breaches": 7
+        },
+        {
+          "name": "Reporting",
+          "total": 36,
+          "breaches": 1
+        }
+      ],
+      "categories": [
+        {
+          "name": "Access",
+          "total": 68
+        },
+        {
+          "name": "Performance",
+          "total": 63
+        },
+        {
+          "name": "Database",
+          "total": 55
+        },
+        {
+          "name": "Integration",
+          "total": 54
+        },
+        {
+          "name": "Availability",
+          "total": 27
+        }
+      ],
+      "overdue": [
+        {
+          "incident_id": "INC-00722",
+          "service": "Orders",
+          "priority": "P2",
+          "category": "Access",
+          "opened_at": "2026-10-14 17:24:00",
+          "sla_minutes": 240,
+          "age_minutes": 68076
+        },
+        {
+          "incident_id": "INC-00302",
+          "service": "Accounts",
+          "priority": "P2",
+          "category": "Database",
+          "opened_at": "2026-11-27 09:39:00",
+          "sla_minutes": 240,
+          "age_minutes": 5181
+        }
+      ]
+    },
+    "All|P3": {
+      "metrics": {
+        "total": 603,
+        "resolved": 593,
+        "open": 10,
+        "breaches": 117,
+        "overdue_open": 8,
+        "mttr_minutes": 996.3,
+        "breach_pct": 19.4
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 127,
+          "breaches": 22
+        },
+        {
+          "month": "2026-08",
+          "total": 116,
+          "breaches": 21
+        },
+        {
+          "month": "2026-09",
+          "total": 127,
+          "breaches": 26
+        },
+        {
+          "month": "2026-10",
+          "total": 109,
+          "breaches": 15
+        },
+        {
+          "month": "2026-11",
+          "total": 124,
+          "breaches": 33
+        }
+      ],
+      "services": [
+        {
+          "name": "Orders",
+          "total": 185,
+          "breaches": 56
+        },
+        {
+          "name": "Billing",
+          "total": 156,
+          "breaches": 26
+        },
+        {
+          "name": "Reporting",
+          "total": 96,
+          "breaches": 14
+        },
+        {
+          "name": "Catalog",
+          "total": 90,
+          "breaches": 8
+        },
+        {
+          "name": "Accounts",
+          "total": 76,
+          "breaches": 13
+        }
+      ],
+      "categories": [
+        {
+          "name": "Access",
+          "total": 156
+        },
+        {
+          "name": "Performance",
+          "total": 145
+        },
+        {
+          "name": "Database",
+          "total": 129
+        },
+        {
+          "name": "Integration",
+          "total": 114
+        },
+        {
+          "name": "Availability",
+          "total": 59
+        }
+      ],
+      "overdue": [
+        {
+          "incident_id": "INC-00060",
+          "service": "Orders",
+          "priority": "P3",
+          "category": "Integration",
+          "opened_at": "2026-09-11 18:06:00",
+          "sla_minutes": 1440,
+          "age_minutes": 115554
+        },
+        {
+          "incident_id": "INC-00485",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Availability",
+          "opened_at": "2026-09-12 10:39:00",
+          "sla_minutes": 1440,
+          "age_minutes": 114561
+        },
+        {
+          "incident_id": "INC-00724",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Access",
+          "opened_at": "2026-11-01 17:02:00",
+          "sla_minutes": 1440,
+          "age_minutes": 42178
+        },
+        {
+          "incident_id": "INC-00507",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Database",
+          "opened_at": "2026-11-02 06:34:00",
+          "sla_minutes": 1440,
+          "age_minutes": 41366
+        },
+        {
+          "incident_id": "INC-00719",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Integration",
+          "opened_at": "2026-11-04 08:42:00",
+          "sla_minutes": 1440,
+          "age_minutes": 38358
+        },
+        {
+          "incident_id": "INC-00736",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Database",
+          "opened_at": "2026-11-04 12:43:00",
+          "sla_minutes": 1440,
+          "age_minutes": 38117
+        },
+        {
+          "incident_id": "INC-00053",
+          "service": "Orders",
+          "priority": "P3",
+          "category": "Access",
+          "opened_at": "2026-11-12 04:10:00",
+          "sla_minutes": 1440,
+          "age_minutes": 27110
+        },
+        {
+          "incident_id": "INC-00886",
+          "service": "Billing",
+          "priority": "P3",
+          "category": "Integration",
+          "opened_at": "2026-11-25 20:45:00",
+          "sla_minutes": 1440,
+          "age_minutes": 7395
+        }
+      ]
+    },
+    "All|P4": {
+      "metrics": {
+        "total": 279,
+        "resolved": 274,
+        "open": 5,
+        "breaches": 45,
+        "overdue_open": 4,
+        "mttr_minutes": 1715.8,
+        "breach_pct": 16.1
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 56,
+          "breaches": 14
+        },
+        {
+          "month": "2026-08",
+          "total": 47,
+          "breaches": 5
+        },
+        {
+          "month": "2026-09",
+          "total": 53,
+          "breaches": 4
+        },
+        {
+          "month": "2026-10",
+          "total": 65,
+          "breaches": 8
+        },
+        {
+          "month": "2026-11",
+          "total": 58,
+          "breaches": 14
+        }
+      ],
+      "services": [
+        {
+          "name": "Orders",
+          "total": 85,
+          "breaches": 20
+        },
+        {
+          "name": "Billing",
+          "total": 69,
+          "breaches": 9
+        },
+        {
+          "name": "Catalog",
+          "total": 46,
+          "breaches": 7
+        },
+        {
+          "name": "Reporting",
+          "total": 42,
+          "breaches": 4
+        },
+        {
+          "name": "Accounts",
+          "total": 37,
+          "breaches": 5
+        }
+      ],
+      "categories": [
+        {
+          "name": "Access",
+          "total": 68
+        },
+        {
+          "name": "Integration",
+          "total": 68
+        },
+        {
+          "name": "Performance",
+          "total": 65
+        },
+        {
+          "name": "Database",
+          "total": 55
+        },
+        {
+          "name": "Availability",
+          "total": 23
+        }
+      ],
+      "overdue": [
+        {
+          "incident_id": "INC-00272",
+          "service": "Accounts",
+          "priority": "P4",
+          "category": "Integration",
+          "opened_at": "2026-07-24 04:23:00",
+          "sla_minutes": 2880,
+          "age_minutes": 186937
+        },
+        {
+          "incident_id": "INC-00182",
+          "service": "Orders",
+          "priority": "P4",
+          "category": "Performance",
+          "opened_at": "2026-11-02 18:37:00",
+          "sla_minutes": 2880,
+          "age_minutes": 40643
+        },
+        {
+          "incident_id": "INC-00367",
+          "service": "Orders",
+          "priority": "P4",
+          "category": "Access",
+          "opened_at": "2026-11-18 05:47:00",
+          "sla_minutes": 2880,
+          "age_minutes": 18373
+        },
+        {
+          "incident_id": "INC-01121",
+          "service": "Billing",
+          "priority": "P4",
+          "category": "Integration",
+          "opened_at": "2026-11-28 17:05:00",
+          "sla_minutes": 2880,
+          "age_minutes": 3295
+        }
+      ]
+    },
+    "Accounts|All": {
+      "metrics": {
+        "total": 173,
+        "resolved": 170,
+        "open": 3,
+        "breaches": 27,
+        "overdue_open": 2,
+        "mttr_minutes": 788.8,
+        "breach_pct": 15.6
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 36,
+          "breaches": 4
+        },
+        {
+          "month": "2026-08",
+          "total": 44,
+          "breaches": 10
+        },
+        {
+          "month": "2026-09",
+          "total": 29,
+          "breaches": 6
+        },
+        {
+          "month": "2026-10",
+          "total": 36,
+          "breaches": 3
+        },
+        {
+          "month": "2026-11",
+          "total": 28,
+          "breaches": 4
+        }
+      ],
+      "services": [
+        {
+          "name": "Accounts",
+          "total": 173,
+          "breaches": 27
+        }
+      ],
+      "categories": [
+        {
+          "name": "Access",
+          "total": 49
+        },
+        {
+          "name": "Database",
+          "total": 46
+        },
+        {
+          "name": "Integration",
+          "total": 36
+        },
+        {
+          "name": "Performance",
+          "total": 32
+        },
+        {
+          "name": "Availability",
+          "total": 10
+        }
+      ],
+      "overdue": [
+        {
+          "incident_id": "INC-00272",
+          "service": "Accounts",
+          "priority": "P4",
+          "category": "Integration",
+          "opened_at": "2026-07-24 04:23:00",
+          "sla_minutes": 2880,
+          "age_minutes": 186937
+        },
+        {
+          "incident_id": "INC-00302",
+          "service": "Accounts",
+          "priority": "P2",
+          "category": "Database",
+          "opened_at": "2026-11-27 09:39:00",
+          "sla_minutes": 240,
+          "age_minutes": 5181
+        }
+      ]
+    },
+    "Accounts|P1": {
+      "metrics": {
+        "total": 9,
+        "resolved": 9,
+        "open": 0,
+        "breaches": 2,
+        "overdue_open": 0,
+        "mttr_minutes": 27.9,
+        "breach_pct": 22.2
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 2,
+          "breaches": 0
+        },
+        {
+          "month": "2026-08",
+          "total": 1,
+          "breaches": 1
+        },
+        {
+          "month": "2026-09",
+          "total": 3,
+          "breaches": 0
+        },
+        {
+          "month": "2026-10",
+          "total": 1,
+          "breaches": 1
+        },
+        {
+          "month": "2026-11",
+          "total": 2,
+          "breaches": 0
+        }
+      ],
+      "services": [
+        {
+          "name": "Accounts",
+          "total": 9,
+          "breaches": 2
+        }
+      ],
+      "categories": [
+        {
+          "name": "Database",
+          "total": 6
+        },
+        {
+          "name": "Access",
+          "total": 1
+        },
+        {
+          "name": "Integration",
+          "total": 1
+        },
+        {
+          "name": "Performance",
+          "total": 1
+        }
+      ],
+      "overdue": []
+    },
+    "Accounts|P2": {
+      "metrics": {
+        "total": 51,
+        "resolved": 50,
+        "open": 1,
+        "breaches": 7,
+        "overdue_open": 1,
+        "mttr_minutes": 126.8,
+        "breach_pct": 13.7
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 4,
+          "breaches": 0
+        },
+        {
+          "month": "2026-08",
+          "total": 22,
+          "breaches": 4
+        },
+        {
+          "month": "2026-09",
+          "total": 5,
+          "breaches": 2
+        },
+        {
+          "month": "2026-10",
+          "total": 11,
+          "breaches": 0
+        },
+        {
+          "month": "2026-11",
+          "total": 9,
+          "breaches": 1
+        }
+      ],
+      "services": [
+        {
+          "name": "Accounts",
+          "total": 51,
+          "breaches": 7
+        }
+      ],
+      "categories": [
+        {
+          "name": "Database",
+          "total": 16
+        },
+        {
+          "name": "Access",
+          "total": 12
+        },
+        {
+          "name": "Performance",
+          "total": 11
+        },
+        {
+          "name": "Integration",
+          "total": 8
+        },
+        {
+          "name": "Availability",
+          "total": 4
+        }
+      ],
+      "overdue": [
+        {
+          "incident_id": "INC-00302",
+          "service": "Accounts",
+          "priority": "P2",
+          "category": "Database",
+          "opened_at": "2026-11-27 09:39:00",
+          "sla_minutes": 240,
+          "age_minutes": 5181
+        }
+      ]
+    },
+    "Accounts|P3": {
+      "metrics": {
+        "total": 76,
+        "resolved": 75,
+        "open": 1,
+        "breaches": 13,
+        "overdue_open": 0,
+        "mttr_minutes": 950.6,
+        "breach_pct": 17.1
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 19,
+          "breaches": 1
+        },
+        {
+          "month": "2026-08",
+          "total": 18,
+          "breaches": 5
+        },
+        {
+          "month": "2026-09",
+          "total": 13,
+          "breaches": 3
+        },
+        {
+          "month": "2026-10",
+          "total": 16,
+          "breaches": 2
+        },
+        {
+          "month": "2026-11",
+          "total": 10,
+          "breaches": 2
+        }
+      ],
+      "services": [
+        {
+          "name": "Accounts",
+          "total": 76,
+          "breaches": 13
+        }
+      ],
+      "categories": [
+        {
+          "name": "Access",
+          "total": 24
+        },
+        {
+          "name": "Integration",
+          "total": 18
+        },
+        {
+          "name": "Performance",
+          "total": 15
+        },
+        {
+          "name": "Database",
+          "total": 13
+        },
+        {
+          "name": "Availability",
+          "total": 6
+        }
+      ],
+      "overdue": []
+    },
+    "Accounts|P4": {
+      "metrics": {
+        "total": 37,
+        "resolved": 36,
+        "open": 1,
+        "breaches": 5,
+        "overdue_open": 1,
+        "mttr_minutes": 1561.2,
+        "breach_pct": 13.5
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 11,
+          "breaches": 3
+        },
+        {
+          "month": "2026-08",
+          "total": 3,
+          "breaches": 0
+        },
+        {
+          "month": "2026-09",
+          "total": 8,
+          "breaches": 1
+        },
+        {
+          "month": "2026-10",
+          "total": 8,
+          "breaches": 0
+        },
+        {
+          "month": "2026-11",
+          "total": 7,
+          "breaches": 1
+        }
+      ],
+      "services": [
+        {
+          "name": "Accounts",
+          "total": 37,
+          "breaches": 5
+        }
+      ],
+      "categories": [
+        {
+          "name": "Access",
+          "total": 12
+        },
+        {
+          "name": "Database",
+          "total": 11
+        },
+        {
+          "name": "Integration",
+          "total": 9
+        },
+        {
+          "name": "Performance",
+          "total": 5
+        }
+      ],
+      "overdue": [
+        {
+          "incident_id": "INC-00272",
+          "service": "Accounts",
+          "priority": "P4",
+          "category": "Integration",
+          "opened_at": "2026-07-24 04:23:00",
+          "sla_minutes": 2880,
+          "age_minutes": 186937
+        }
+      ]
+    },
+    "Billing|All": {
+      "metrics": {
+        "total": 293,
+        "resolved": 290,
+        "open": 3,
+        "breaches": 51,
+        "overdue_open": 3,
+        "mttr_minutes": 849.2,
+        "breach_pct": 17.4
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 71,
+          "breaches": 9
+        },
+        {
+          "month": "2026-08",
+          "total": 52,
+          "breaches": 11
+        },
+        {
+          "month": "2026-09",
+          "total": 56,
+          "breaches": 9
+        },
+        {
+          "month": "2026-10",
+          "total": 55,
+          "breaches": 6
+        },
+        {
+          "month": "2026-11",
+          "total": 59,
+          "breaches": 16
+        }
+      ],
+      "services": [
+        {
+          "name": "Billing",
+          "total": 293,
+          "breaches": 51
+        }
+      ],
+      "categories": [
+        {
+          "name": "Access",
+          "total": 78
+        },
+        {
+          "name": "Database",
+          "total": 69
+        },
+        {
+          "name": "Performance",
+          "total": 67
+        },
+        {
+          "name": "Integration",
+          "total": 56
+        },
+        {
+          "name": "Availability",
+          "total": 23
+        }
+      ],
+      "overdue": [
+        {
+          "incident_id": "INC-00886",
+          "service": "Billing",
+          "priority": "P3",
+          "category": "Integration",
+          "opened_at": "2026-11-25 20:45:00",
+          "sla_minutes": 1440,
+          "age_minutes": 7395
+        },
+        {
+          "incident_id": "INC-01121",
+          "service": "Billing",
+          "priority": "P4",
+          "category": "Integration",
+          "opened_at": "2026-11-28 17:05:00",
+          "sla_minutes": 2880,
+          "age_minutes": 3295
+        },
+        {
+          "incident_id": "INC-00460",
+          "service": "Billing",
+          "priority": "P1",
+          "category": "Integration",
+          "opened_at": "2026-11-29 16:25:00",
+          "sla_minutes": 60,
+          "age_minutes": 1895
+        }
+      ]
+    },
+    "Billing|P1": {
+      "metrics": {
+        "total": 11,
+        "resolved": 10,
+        "open": 1,
+        "breaches": 3,
+        "overdue_open": 1,
+        "mttr_minutes": 47.1,
+        "breach_pct": 27.3
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 4,
+          "breaches": 0
+        },
+        {
+          "month": "2026-08",
+          "total": 1,
+          "breaches": 0
+        },
+        {
+          "month": "2026-09",
+          "total": 2,
+          "breaches": 1
+        },
+        {
+          "month": "2026-10",
+          "total": 1,
+          "breaches": 0
+        },
+        {
+          "month": "2026-11",
+          "total": 3,
+          "breaches": 2
+        }
+      ],
+      "services": [
+        {
+          "name": "Billing",
+          "total": 11,
+          "breaches": 3
+        }
+      ],
+      "categories": [
+        {
+          "name": "Database",
+          "total": 4
+        },
+        {
+          "name": "Availability",
+          "total": 3
+        },
+        {
+          "name": "Performance",
+          "total": 3
+        },
+        {
+          "name": "Integration",
+          "total": 1
+        }
+      ],
+      "overdue": [
+        {
+          "incident_id": "INC-00460",
+          "service": "Billing",
+          "priority": "P1",
+          "category": "Integration",
+          "opened_at": "2026-11-29 16:25:00",
+          "sla_minutes": 60,
+          "age_minutes": 1895
+        }
+      ]
+    },
+    "Billing|P2": {
+      "metrics": {
+        "total": 57,
+        "resolved": 57,
+        "open": 0,
+        "breaches": 13,
+        "overdue_open": 0,
+        "mttr_minutes": 166.9,
+        "breach_pct": 22.8
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 17,
+          "breaches": 5
+        },
+        {
+          "month": "2026-08",
+          "total": 7,
+          "breaches": 3
+        },
+        {
+          "month": "2026-09",
+          "total": 8,
+          "breaches": 1
+        },
+        {
+          "month": "2026-10",
+          "total": 14,
+          "breaches": 2
+        },
+        {
+          "month": "2026-11",
+          "total": 11,
+          "breaches": 2
+        }
+      ],
+      "services": [
+        {
+          "name": "Billing",
+          "total": 57,
+          "breaches": 13
+        }
+      ],
+      "categories": [
+        {
+          "name": "Access",
+          "total": 18
+        },
+        {
+          "name": "Database",
+          "total": 14
+        },
+        {
+          "name": "Integration",
+          "total": 10
+        },
+        {
+          "name": "Performance",
+          "total": 10
+        },
+        {
+          "name": "Availability",
+          "total": 5
+        }
+      ],
+      "overdue": []
+    },
+    "Billing|P3": {
+      "metrics": {
+        "total": 156,
+        "resolved": 155,
+        "open": 1,
+        "breaches": 26,
+        "overdue_open": 1,
+        "mttr_minutes": 842.1,
+        "breach_pct": 16.7
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 34,
+          "breaches": 3
+        },
+        {
+          "month": "2026-08",
+          "total": 30,
+          "breaches": 7
+        },
+        {
+          "month": "2026-09",
+          "total": 33,
+          "breaches": 6
+        },
+        {
+          "month": "2026-10",
+          "total": 26,
+          "breaches": 1
+        },
+        {
+          "month": "2026-11",
+          "total": 33,
+          "breaches": 9
+        }
+      ],
+      "services": [
+        {
+          "name": "Billing",
+          "total": 156,
+          "breaches": 26
+        }
+      ],
+      "categories": [
+        {
+          "name": "Access",
+          "total": 41
+        },
+        {
+          "name": "Performance",
+          "total": 39
+        },
+        {
+          "name": "Database",
+          "total": 37
+        },
+        {
+          "name": "Integration",
+          "total": 26
+        },
+        {
+          "name": "Availability",
+          "total": 13
+        }
+      ],
+      "overdue": [
+        {
+          "incident_id": "INC-00886",
+          "service": "Billing",
+          "priority": "P3",
+          "category": "Integration",
+          "opened_at": "2026-11-25 20:45:00",
+          "sla_minutes": 1440,
+          "age_minutes": 7395
+        }
+      ]
+    },
+    "Billing|P4": {
+      "metrics": {
+        "total": 69,
+        "resolved": 68,
+        "open": 1,
+        "breaches": 9,
+        "overdue_open": 1,
+        "mttr_minutes": 1555.1,
+        "breach_pct": 13.0
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 16,
+          "breaches": 1
+        },
+        {
+          "month": "2026-08",
+          "total": 14,
+          "breaches": 1
+        },
+        {
+          "month": "2026-09",
+          "total": 13,
+          "breaches": 1
+        },
+        {
+          "month": "2026-10",
+          "total": 14,
+          "breaches": 3
+        },
+        {
+          "month": "2026-11",
+          "total": 12,
+          "breaches": 3
+        }
+      ],
+      "services": [
+        {
+          "name": "Billing",
+          "total": 69,
+          "breaches": 9
+        }
+      ],
+      "categories": [
+        {
+          "name": "Access",
+          "total": 19
+        },
+        {
+          "name": "Integration",
+          "total": 19
+        },
+        {
+          "name": "Performance",
+          "total": 15
+        },
+        {
+          "name": "Database",
+          "total": 14
+        },
+        {
+          "name": "Availability",
+          "total": 2
+        }
+      ],
+      "overdue": [
+        {
+          "incident_id": "INC-01121",
+          "service": "Billing",
+          "priority": "P4",
+          "category": "Integration",
+          "opened_at": "2026-11-28 17:05:00",
+          "sla_minutes": 2880,
+          "age_minutes": 3295
+        }
+      ]
+    },
+    "Catalog|All": {
+      "metrics": {
+        "total": 189,
+        "resolved": 188,
+        "open": 1,
+        "breaches": 24,
+        "overdue_open": 0,
+        "mttr_minutes": 786.2,
+        "breach_pct": 12.7
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 39,
+          "breaches": 7
+        },
+        {
+          "month": "2026-08",
+          "total": 37,
+          "breaches": 5
+        },
+        {
+          "month": "2026-09",
+          "total": 35,
+          "breaches": 3
+        },
+        {
+          "month": "2026-10",
+          "total": 41,
+          "breaches": 4
+        },
+        {
+          "month": "2026-11",
+          "total": 37,
+          "breaches": 5
+        }
+      ],
+      "services": [
+        {
+          "name": "Catalog",
+          "total": 189,
+          "breaches": 24
+        }
+      ],
+      "categories": [
+        {
+          "name": "Access",
+          "total": 48
+        },
+        {
+          "name": "Performance",
+          "total": 44
+        },
+        {
+          "name": "Integration",
+          "total": 41
+        },
+        {
+          "name": "Database",
+          "total": 33
+        },
+        {
+          "name": "Availability",
+          "total": 23
+        }
+      ],
+      "overdue": []
+    },
+    "Catalog|P1": {
+      "metrics": {
+        "total": 7,
+        "resolved": 7,
+        "open": 0,
+        "breaches": 2,
+        "overdue_open": 0,
+        "mttr_minutes": 41.4,
+        "breach_pct": 28.6
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 2,
+          "breaches": 1
+        },
+        {
+          "month": "2026-08",
+          "total": 0,
+          "breaches": 0
+        },
+        {
+          "month": "2026-09",
+          "total": 1,
+          "breaches": 0
+        },
+        {
+          "month": "2026-10",
+          "total": 3,
+          "breaches": 1
+        },
+        {
+          "month": "2026-11",
+          "total": 1,
+          "breaches": 0
+        }
+      ],
+      "services": [
+        {
+          "name": "Catalog",
+          "total": 7,
+          "breaches": 2
+        }
+      ],
+      "categories": [
+        {
+          "name": "Integration",
+          "total": 5
+        },
+        {
+          "name": "Access",
+          "total": 1
+        },
+        {
+          "name": "Database",
+          "total": 1
+        }
+      ],
+      "overdue": []
+    },
+    "Catalog|P2": {
+      "metrics": {
+        "total": 46,
+        "resolved": 46,
+        "open": 0,
+        "breaches": 7,
+        "overdue_open": 0,
+        "mttr_minutes": 147.7,
+        "breach_pct": 15.2
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 10,
+          "breaches": 1
+        },
+        {
+          "month": "2026-08",
+          "total": 7,
+          "breaches": 2
+        },
+        {
+          "month": "2026-09",
+          "total": 11,
+          "breaches": 2
+        },
+        {
+          "month": "2026-10",
+          "total": 10,
+          "breaches": 2
+        },
+        {
+          "month": "2026-11",
+          "total": 8,
+          "breaches": 0
+        }
+      ],
+      "services": [
+        {
+          "name": "Catalog",
+          "total": 46,
+          "breaches": 7
+        }
+      ],
+      "categories": [
+        {
+          "name": "Database",
+          "total": 11
+        },
+        {
+          "name": "Availability",
+          "total": 9
+        },
+        {
+          "name": "Integration",
+          "total": 9
+        },
+        {
+          "name": "Performance",
+          "total": 9
+        },
+        {
+          "name": "Access",
+          "total": 8
+        }
+      ],
+      "overdue": []
+    },
+    "Catalog|P3": {
+      "metrics": {
+        "total": 90,
+        "resolved": 89,
+        "open": 1,
+        "breaches": 8,
+        "overdue_open": 0,
+        "mttr_minutes": 724.4,
+        "breach_pct": 8.9
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 17,
+          "breaches": 2
+        },
+        {
+          "month": "2026-08",
+          "total": 17,
+          "breaches": 1
+        },
+        {
+          "month": "2026-09",
+          "total": 17,
+          "breaches": 1
+        },
+        {
+          "month": "2026-10",
+          "total": 19,
+          "breaches": 1
+        },
+        {
+          "month": "2026-11",
+          "total": 20,
+          "breaches": 3
+        }
+      ],
+      "services": [
+        {
+          "name": "Catalog",
+          "total": 90,
+          "breaches": 8
+        }
+      ],
+      "categories": [
+        {
+          "name": "Access",
+          "total": 26
+        },
+        {
+          "name": "Performance",
+          "total": 25
+        },
+        {
+          "name": "Database",
+          "total": 14
+        },
+        {
+          "name": "Integration",
+          "total": 14
+        },
+        {
+          "name": "Availability",
+          "total": 11
+        }
+      ],
+      "overdue": []
+    },
+    "Catalog|P4": {
+      "metrics": {
+        "total": 46,
+        "resolved": 46,
+        "open": 0,
+        "breaches": 7,
+        "overdue_open": 0,
+        "mttr_minutes": 1657.5,
+        "breach_pct": 15.2
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 10,
+          "breaches": 3
+        },
+        {
+          "month": "2026-08",
+          "total": 13,
+          "breaches": 2
+        },
+        {
+          "month": "2026-09",
+          "total": 6,
+          "breaches": 0
+        },
+        {
+          "month": "2026-10",
+          "total": 9,
+          "breaches": 0
+        },
+        {
+          "month": "2026-11",
+          "total": 8,
+          "breaches": 2
+        }
+      ],
+      "services": [
+        {
+          "name": "Catalog",
+          "total": 46,
+          "breaches": 7
+        }
+      ],
+      "categories": [
+        {
+          "name": "Access",
+          "total": 13
+        },
+        {
+          "name": "Integration",
+          "total": 13
+        },
+        {
+          "name": "Performance",
+          "total": 10
+        },
+        {
+          "name": "Database",
+          "total": 7
+        },
+        {
+          "name": "Availability",
+          "total": 3
+        }
+      ],
+      "overdue": []
+    },
+    "Orders|All": {
+      "metrics": {
+        "total": 362,
+        "resolved": 356,
+        "open": 6,
+        "breaches": 103,
+        "overdue_open": 5,
+        "mttr_minutes": 1234.2,
+        "breach_pct": 28.5
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 66,
+          "breaches": 24
+        },
+        {
+          "month": "2026-08",
+          "total": 70,
+          "breaches": 14
+        },
+        {
+          "month": "2026-09",
+          "total": 82,
+          "breaches": 21
+        },
+        {
+          "month": "2026-10",
+          "total": 70,
+          "breaches": 18
+        },
+        {
+          "month": "2026-11",
+          "total": 74,
+          "breaches": 26
+        }
+      ],
+      "services": [
+        {
+          "name": "Orders",
+          "total": 362,
+          "breaches": 103
+        }
+      ],
+      "categories": [
+        {
+          "name": "Performance",
+          "total": 111
+        },
+        {
+          "name": "Database",
+          "total": 72
+        },
+        {
+          "name": "Integration",
+          "total": 71
+        },
+        {
+          "name": "Access",
+          "total": 68
+        },
+        {
+          "name": "Availability",
+          "total": 40
+        }
+      ],
+      "overdue": [
+        {
+          "incident_id": "INC-00060",
+          "service": "Orders",
+          "priority": "P3",
+          "category": "Integration",
+          "opened_at": "2026-09-11 18:06:00",
+          "sla_minutes": 1440,
+          "age_minutes": 115554
+        },
+        {
+          "incident_id": "INC-00722",
+          "service": "Orders",
+          "priority": "P2",
+          "category": "Access",
+          "opened_at": "2026-10-14 17:24:00",
+          "sla_minutes": 240,
+          "age_minutes": 68076
+        },
+        {
+          "incident_id": "INC-00182",
+          "service": "Orders",
+          "priority": "P4",
+          "category": "Performance",
+          "opened_at": "2026-11-02 18:37:00",
+          "sla_minutes": 2880,
+          "age_minutes": 40643
+        },
+        {
+          "incident_id": "INC-00053",
+          "service": "Orders",
+          "priority": "P3",
+          "category": "Access",
+          "opened_at": "2026-11-12 04:10:00",
+          "sla_minutes": 1440,
+          "age_minutes": 27110
+        },
+        {
+          "incident_id": "INC-00367",
+          "service": "Orders",
+          "priority": "P4",
+          "category": "Access",
+          "opened_at": "2026-11-18 05:47:00",
+          "sla_minutes": 2880,
+          "age_minutes": 18373
+        }
+      ]
+    },
+    "Orders|P1": {
+      "metrics": {
+        "total": 15,
+        "resolved": 15,
+        "open": 0,
+        "breaches": 7,
+        "overdue_open": 0,
+        "mttr_minutes": 49.7,
+        "breach_pct": 46.7
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 3,
+          "breaches": 1
+        },
+        {
+          "month": "2026-08",
+          "total": 6,
+          "breaches": 3
+        },
+        {
+          "month": "2026-09",
+          "total": 2,
+          "breaches": 1
+        },
+        {
+          "month": "2026-10",
+          "total": 2,
+          "breaches": 1
+        },
+        {
+          "month": "2026-11",
+          "total": 2,
+          "breaches": 1
+        }
+      ],
+      "services": [
+        {
+          "name": "Orders",
+          "total": 15,
+          "breaches": 7
+        }
+      ],
+      "categories": [
+        {
+          "name": "Database",
+          "total": 7
+        },
+        {
+          "name": "Availability",
+          "total": 4
+        },
+        {
+          "name": "Integration",
+          "total": 2
+        },
+        {
+          "name": "Performance",
+          "total": 2
+        }
+      ],
+      "overdue": []
+    },
+    "Orders|P2": {
+      "metrics": {
+        "total": 77,
+        "resolved": 76,
+        "open": 1,
+        "breaches": 20,
+        "overdue_open": 1,
+        "mttr_minutes": 188.4,
+        "breach_pct": 26.0
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 7,
+          "breaches": 2
+        },
+        {
+          "month": "2026-08",
+          "total": 16,
+          "breaches": 4
+        },
+        {
+          "month": "2026-09",
+          "total": 24,
+          "breaches": 7
+        },
+        {
+          "month": "2026-10",
+          "total": 12,
+          "breaches": 3
+        },
+        {
+          "month": "2026-11",
+          "total": 18,
+          "breaches": 4
+        }
+      ],
+      "services": [
+        {
+          "name": "Orders",
+          "total": 77,
+          "breaches": 20
+        }
+      ],
+      "categories": [
+        {
+          "name": "Performance",
+          "total": 25
+        },
+        {
+          "name": "Access",
+          "total": 20
+        },
+        {
+          "name": "Integration",
+          "total": 15
+        },
+        {
+          "name": "Database",
+          "total": 10
+        },
+        {
+          "name": "Availability",
+          "total": 7
+        }
+      ],
+      "overdue": [
+        {
+          "incident_id": "INC-00722",
+          "service": "Orders",
+          "priority": "P2",
+          "category": "Access",
+          "opened_at": "2026-10-14 17:24:00",
+          "sla_minutes": 240,
+          "age_minutes": 68076
+        }
+      ]
+    },
+    "Orders|P3": {
+      "metrics": {
+        "total": 185,
+        "resolved": 183,
+        "open": 2,
+        "breaches": 56,
+        "overdue_open": 2,
+        "mttr_minutes": 1378.2,
+        "breach_pct": 30.3
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 40,
+          "breaches": 15
+        },
+        {
+          "month": "2026-08",
+          "total": 36,
+          "breaches": 6
+        },
+        {
+          "month": "2026-09",
+          "total": 40,
+          "breaches": 12
+        },
+        {
+          "month": "2026-10",
+          "total": 33,
+          "breaches": 10
+        },
+        {
+          "month": "2026-11",
+          "total": 36,
+          "breaches": 13
+        }
+      ],
+      "services": [
+        {
+          "name": "Orders",
+          "total": 185,
+          "breaches": 56
+        }
+      ],
+      "categories": [
+        {
+          "name": "Performance",
+          "total": 54
+        },
+        {
+          "name": "Database",
+          "total": 42
+        },
+        {
+          "name": "Access",
+          "total": 36
+        },
+        {
+          "name": "Integration",
+          "total": 34
+        },
+        {
+          "name": "Availability",
+          "total": 19
+        }
+      ],
+      "overdue": [
+        {
+          "incident_id": "INC-00060",
+          "service": "Orders",
+          "priority": "P3",
+          "category": "Integration",
+          "opened_at": "2026-09-11 18:06:00",
+          "sla_minutes": 1440,
+          "age_minutes": 115554
+        },
+        {
+          "incident_id": "INC-00053",
+          "service": "Orders",
+          "priority": "P3",
+          "category": "Access",
+          "opened_at": "2026-11-12 04:10:00",
+          "sla_minutes": 1440,
+          "age_minutes": 27110
+        }
+      ]
+    },
+    "Orders|P4": {
+      "metrics": {
+        "total": 85,
+        "resolved": 82,
+        "open": 3,
+        "breaches": 20,
+        "overdue_open": 2,
+        "mttr_minutes": 2098.5,
+        "breach_pct": 23.5
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 16,
+          "breaches": 6
+        },
+        {
+          "month": "2026-08",
+          "total": 12,
+          "breaches": 1
+        },
+        {
+          "month": "2026-09",
+          "total": 16,
+          "breaches": 1
+        },
+        {
+          "month": "2026-10",
+          "total": 23,
+          "breaches": 4
+        },
+        {
+          "month": "2026-11",
+          "total": 18,
+          "breaches": 8
+        }
+      ],
+      "services": [
+        {
+          "name": "Orders",
+          "total": 85,
+          "breaches": 20
+        }
+      ],
+      "categories": [
+        {
+          "name": "Performance",
+          "total": 30
+        },
+        {
+          "name": "Integration",
+          "total": 20
+        },
+        {
+          "name": "Database",
+          "total": 13
+        },
+        {
+          "name": "Access",
+          "total": 12
+        },
+        {
+          "name": "Availability",
+          "total": 10
+        }
+      ],
+      "overdue": [
+        {
+          "incident_id": "INC-00182",
+          "service": "Orders",
+          "priority": "P4",
+          "category": "Performance",
+          "opened_at": "2026-11-02 18:37:00",
+          "sla_minutes": 2880,
+          "age_minutes": 40643
+        },
+        {
+          "incident_id": "INC-00367",
+          "service": "Orders",
+          "priority": "P4",
+          "category": "Access",
+          "opened_at": "2026-11-18 05:47:00",
+          "sla_minutes": 2880,
+          "age_minutes": 18373
+        }
+      ]
+    },
+    "Reporting|All": {
+      "metrics": {
+        "total": 183,
+        "resolved": 178,
+        "open": 5,
+        "breaches": 19,
+        "overdue_open": 5,
+        "mttr_minutes": 773.1,
+        "breach_pct": 10.4
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 33,
+          "breaches": 2
+        },
+        {
+          "month": "2026-08",
+          "total": 27,
+          "breaches": 3
+        },
+        {
+          "month": "2026-09",
+          "total": 43,
+          "breaches": 5
+        },
+        {
+          "month": "2026-10",
+          "total": 32,
+          "breaches": 3
+        },
+        {
+          "month": "2026-11",
+          "total": 48,
+          "breaches": 6
+        }
+      ],
+      "services": [
+        {
+          "name": "Reporting",
+          "total": 183,
+          "breaches": 19
+        }
+      ],
+      "categories": [
+        {
+          "name": "Access",
+          "total": 54
+        },
+        {
+          "name": "Integration",
+          "total": 43
+        },
+        {
+          "name": "Database",
+          "total": 39
+        },
+        {
+          "name": "Performance",
+          "total": 26
+        },
+        {
+          "name": "Availability",
+          "total": 21
+        }
+      ],
+      "overdue": [
+        {
+          "incident_id": "INC-00485",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Availability",
+          "opened_at": "2026-09-12 10:39:00",
+          "sla_minutes": 1440,
+          "age_minutes": 114561
+        },
+        {
+          "incident_id": "INC-00724",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Access",
+          "opened_at": "2026-11-01 17:02:00",
+          "sla_minutes": 1440,
+          "age_minutes": 42178
+        },
+        {
+          "incident_id": "INC-00507",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Database",
+          "opened_at": "2026-11-02 06:34:00",
+          "sla_minutes": 1440,
+          "age_minutes": 41366
+        },
+        {
+          "incident_id": "INC-00719",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Integration",
+          "opened_at": "2026-11-04 08:42:00",
+          "sla_minutes": 1440,
+          "age_minutes": 38358
+        },
+        {
+          "incident_id": "INC-00736",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Database",
+          "opened_at": "2026-11-04 12:43:00",
+          "sla_minutes": 1440,
+          "age_minutes": 38117
+        }
+      ]
+    },
+    "Reporting|P1": {
+      "metrics": {
+        "total": 9,
+        "resolved": 9,
+        "open": 0,
+        "breaches": 0,
+        "overdue_open": 0,
+        "mttr_minutes": 30.6,
+        "breach_pct": 0.0
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 2,
+          "breaches": 0
+        },
+        {
+          "month": "2026-08",
+          "total": 0,
+          "breaches": 0
+        },
+        {
+          "month": "2026-09",
+          "total": 3,
+          "breaches": 0
+        },
+        {
+          "month": "2026-10",
+          "total": 0,
+          "breaches": 0
+        },
+        {
+          "month": "2026-11",
+          "total": 4,
+          "breaches": 0
+        }
+      ],
+      "services": [
+        {
+          "name": "Reporting",
+          "total": 9,
+          "breaches": 0
+        }
+      ],
+      "categories": [
+        {
+          "name": "Access",
+          "total": 3
+        },
+        {
+          "name": "Database",
+          "total": 2
+        },
+        {
+          "name": "Integration",
+          "total": 2
+        },
+        {
+          "name": "Availability",
+          "total": 1
+        },
+        {
+          "name": "Performance",
+          "total": 1
+        }
+      ],
+      "overdue": []
+    },
+    "Reporting|P2": {
+      "metrics": {
+        "total": 36,
+        "resolved": 36,
+        "open": 0,
+        "breaches": 1,
+        "overdue_open": 0,
+        "mttr_minutes": 144.4,
+        "breach_pct": 2.8
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 11,
+          "breaches": 0
+        },
+        {
+          "month": "2026-08",
+          "total": 7,
+          "breaches": 0
+        },
+        {
+          "month": "2026-09",
+          "total": 6,
+          "breaches": 0
+        },
+        {
+          "month": "2026-10",
+          "total": 6,
+          "breaches": 1
+        },
+        {
+          "month": "2026-11",
+          "total": 6,
+          "breaches": 0
+        }
+      ],
+      "services": [
+        {
+          "name": "Reporting",
+          "total": 36,
+          "breaches": 1
+        }
+      ],
+      "categories": [
+        {
+          "name": "Integration",
+          "total": 12
+        },
+        {
+          "name": "Access",
+          "total": 10
+        },
+        {
+          "name": "Performance",
+          "total": 8
+        },
+        {
+          "name": "Database",
+          "total": 4
+        },
+        {
+          "name": "Availability",
+          "total": 2
+        }
+      ],
+      "overdue": []
+    },
+    "Reporting|P3": {
+      "metrics": {
+        "total": 96,
+        "resolved": 91,
+        "open": 5,
+        "breaches": 14,
+        "overdue_open": 5,
+        "mttr_minutes": 794.2,
+        "breach_pct": 14.6
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 17,
+          "breaches": 1
+        },
+        {
+          "month": "2026-08",
+          "total": 15,
+          "breaches": 2
+        },
+        {
+          "month": "2026-09",
+          "total": 24,
+          "breaches": 4
+        },
+        {
+          "month": "2026-10",
+          "total": 15,
+          "breaches": 1
+        },
+        {
+          "month": "2026-11",
+          "total": 25,
+          "breaches": 6
+        }
+      ],
+      "services": [
+        {
+          "name": "Reporting",
+          "total": 96,
+          "breaches": 14
+        }
+      ],
+      "categories": [
+        {
+          "name": "Access",
+          "total": 29
+        },
+        {
+          "name": "Database",
+          "total": 23
+        },
+        {
+          "name": "Integration",
+          "total": 22
+        },
+        {
+          "name": "Performance",
+          "total": 12
+        },
+        {
+          "name": "Availability",
+          "total": 10
+        }
+      ],
+      "overdue": [
+        {
+          "incident_id": "INC-00485",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Availability",
+          "opened_at": "2026-09-12 10:39:00",
+          "sla_minutes": 1440,
+          "age_minutes": 114561
+        },
+        {
+          "incident_id": "INC-00724",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Access",
+          "opened_at": "2026-11-01 17:02:00",
+          "sla_minutes": 1440,
+          "age_minutes": 42178
+        },
+        {
+          "incident_id": "INC-00507",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Database",
+          "opened_at": "2026-11-02 06:34:00",
+          "sla_minutes": 1440,
+          "age_minutes": 41366
+        },
+        {
+          "incident_id": "INC-00719",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Integration",
+          "opened_at": "2026-11-04 08:42:00",
+          "sla_minutes": 1440,
+          "age_minutes": 38358
+        },
+        {
+          "incident_id": "INC-00736",
+          "service": "Reporting",
+          "priority": "P3",
+          "category": "Database",
+          "opened_at": "2026-11-04 12:43:00",
+          "sla_minutes": 1440,
+          "age_minutes": 38117
+        }
+      ]
+    },
+    "Reporting|P4": {
+      "metrics": {
+        "total": 42,
+        "resolved": 42,
+        "open": 0,
+        "breaches": 4,
+        "overdue_open": 0,
+        "mttr_minutes": 1425.3,
+        "breach_pct": 9.5
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "total": 3,
+          "breaches": 1
+        },
+        {
+          "month": "2026-08",
+          "total": 5,
+          "breaches": 1
+        },
+        {
+          "month": "2026-09",
+          "total": 10,
+          "breaches": 1
+        },
+        {
+          "month": "2026-10",
+          "total": 11,
+          "breaches": 1
+        },
+        {
+          "month": "2026-11",
+          "total": 13,
+          "breaches": 0
+        }
+      ],
+      "services": [
+        {
+          "name": "Reporting",
+          "total": 42,
+          "breaches": 4
+        }
+      ],
+      "categories": [
+        {
+          "name": "Access",
+          "total": 12
+        },
+        {
+          "name": "Database",
+          "total": 10
+        },
+        {
+          "name": "Availability",
+          "total": 8
+        },
+        {
+          "name": "Integration",
+          "total": 7
+        },
+        {
+          "name": "Performance",
+          "total": 5
+        }
+      ],
+      "overdue": []
+    }
+  }
+}
