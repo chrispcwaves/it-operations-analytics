@@ -76,3 +76,12 @@ See [data dictionary and limitations](docs/data_dictionary.md).
 5. Run the tests and show how they reconcile the dashboard with source records.
 
 Take a screenshot of your own browser dashboard after running it; add it to the README when you publish. For an expanded BI portfolio, import `data/incidents.csv` into Power BI and recreate these KPI definitions using measures; a Power BI file is not included.
+
+## Dashboard Preview
+
+Interactive IT operations dashboard analyzing 1,200
+synthetic incidents, SLA compliance, resolution times,
+and service performance.
+
+![IT Operations Dashboard](docs/screenshots/analytics-dashboard.png)
+
