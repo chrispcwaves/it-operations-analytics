@@ -85,3 +85,8 @@ and service performance.
 
 ![IT Operations Dashboard](docs/screenshots/analytics-dashboard.png)
 
+
+## Live Demo
+
+[Launch the Interactive IT Operations Dashboard](https://chrispcwaves.github.io/it-operations-analytics/)
+
